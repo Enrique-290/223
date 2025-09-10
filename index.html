@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DINAMITA GYM POS</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <aside id="sidebar" class="sidebar">
+    <div class="brand">
+      <div class="avatar">DG</div>
+      <div class="brand-text">
+        <strong>DINAMITA</strong>
+        <small>GYM POS</small>
+      </div>
+      <button id="btnToggle" title="Plegar" class="ghost icon">☰</button>
+    </div>
+    <nav>
+      <a href="#/dashboard" class="item"><span>🏠</span>Dashboard</a>
+      <a href="#/ventas" class="item"><span>🧾</span>Ventas</a>
+      <a href="#/inventario" class="item"><span>📦</span>Inventario</a>
+      <a href="#/clientes" class="item"><span>👤</span>Clientes</a>
+      <a href="#/membresias" class="item"><span>🎟️</span>Membresías</a>
+      <a href="#/cafeteria" class="item"><span>☕</span>Cafetería</a>
+      <a href="#/historial" class="item"><span>📑</span>Historial</a>
+      <a href="#/config" class="item"><span>⚙️</span>Configuración</a>
+      <a href="#/ticket" class="item"><span>🧾</span>Ticket 58mm</a>
+    </nav>
+  </aside>
+
+  <main id="main">
+    <header class="topbar">
+      <h1 id="title">Dashboard</h1>
+      <div class="actions">
+        <button id="btnBackup" class="btn outline">💾 Exportar respaldo</button>
+        <label class="btn outline">
+          📦 Importar respaldo
+          <input id="restoreInput" type="file" accept=".json" hidden />
+        </label>
+      </div>
+    </header>
+
+    <section id="view"></section>
+
+    <footer class="dock">
+      <button class="btn dark" id="btnExportCSV">🧳 Exportar ventas (CSV)</button>
+      <button class="btn danger" id="btnExportPDF">📑 Exportar ventas (PDF)</button>
+    </footer>
+  </main>
+
+  <div id="overlay" class="overlay hidden"></div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
